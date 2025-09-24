@@ -1,0 +1,60 @@
+[33mcommit da29425b9611ac5be410fea5431feee4395ca251[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mupdate_dune[m[33m)[m
+Author: NevirSaedi <Nevir.Saedi@gmail.com>
+Date:   Mon Sep 22 04:57:15 2025 -0300
+
+    J: Oops, the intern F'd up!
+
+[33mcommit e8b7dbae25af447cc413d53732ffed3e97a6ae4d[m
+Author: NevirSaedi <Nevir.Saedi@gmail.com>
+Date:   Sun Sep 21 03:15:34 2025 -0300
+
+    I: I have no idea
+
+[33mcommit a22ba0481fe29c83607c9a025441cefdee034177[m
+Author: NevirSaedi <Nevir.Saedi@gmail.com>
+Date:   Sun Sep 21 03:11:27 2025 -0300
+
+    H: What is the point of all this?
+
+[33mcommit a22ced34498c6ebb661998c642f3f82688be794f[m[33m ([m[1;32mmain[m[33m)[m
+Author: NevirSaedi <Nevir.Saedi@gmail.com>
+Date:   Sat Sep 20 04:01:02 2025 -0300
+
+    G: I wonder, did I need to add - before that last line?
+
+[33mcommit 6d48577aa81381730d31e9d9766a7ad18367f3d0[m
+Merge: bff6bf7 c4837d2
+Author: NevirSaedi <Nevir.Saedi@gmail.com>
+Date:   Sat Sep 20 03:50:12 2025 -0300
+
+    F: Merge branch 'add_classics'
+
+[33mcommit bff6bf7e360bc024c14dfdde7f0f694848be52f0[m
+Author: NevirSaedi <Nevir.Saedi@gmail.com>
+Date:   Sat Sep 20 03:46:58 2025 -0300
+
+    E: Messing around to get ready to merge
+
+[33mcommit c4837d2d59c573650b4f8d726e0ada90cf213eaf[m
+Author: NevirSaedi <Nevir.Saedi@gmail.com>
+Date:   Fri Sep 19 03:49:10 2025 -0300
+
+    D: adding classic titles
+
+[33mcommit 8e02f30bfb126a5db4aa2d33178ed56831a64a35[m
+Author: NevirSaedi <Nevir.Saedi@gmail.com>
+Date:   Wed Sep 17 03:23:03 2025 -0300
+
+    C: add quotes
+
+[33mcommit 4e1bd70e238dc1776ff6d112068a0cdf62a2cce0[m
+Author: NevirSaedi <Nevir.Saedi@gmail.com>
+Date:   Wed Sep 17 03:04:36 2025 -0300
+
+    B: add titles
+
+[33mcommit 8b801f41dfca6cbf85195ea8d26597ab67490c19[m
+Author: NevirSaedi <Nevir.Saedi@gmail.com>
+Date:   Mon Sep 15 02:23:17 2025 -0300
+
+    A: add contents.md
